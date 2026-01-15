@@ -1,4 +1,4 @@
-preferred_endpoint: azure_openai
+preferred_endpoint: ollama
 
 endpoints:
   anthropic:
@@ -74,3 +74,10 @@ endpoints:
     models:
       high: claude-3-5-sonnet
       low: llama3.1-8b
+
+  ollama:
+    api_endpoint_env: OLLAMA_URL
+    llm_type: ollama
+    models:
+      high: qwen2.5:0.5b
+      low: qwen2.5:0.5b
